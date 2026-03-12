@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+body {
+    background-color: rgb(106, 158, 255);
+    color: black;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    font-weight: 700;
+}
+#container {
+    font-size: 15px;
+    height: auto;
+    max-width: 50%;
+    min-width: 30%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 5%;
+    background-color: rgb(255, 255, 255);
+    
+}
+#search_button {
+    display: flex;
+    gap: 0;
+    align-items: stretch; /* faz todos crescerem */
+    width: 100%;
+}
+#search {
+    display: flex;
+    flex: 1;
+    background-color: #f0f0f0;
+    border-radius: 8px 0 0 8px;
+    overflow: hidden;
+}
+#search i {
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    color: gray;
+}
+
+#city_name {
+    flex: 1; /* Faz o form ocupar o máximo de espaço disponível */
+    border: none; /* Remove bordas padrão */
+    outline: none; /* Remove contorno quando clicado */
+    font-size: 16px;
+    padding: 10px;
+    background-color: transparent;
+}
+#btn {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 0 8px 8px 0; /* Arredonda só o lado esquerdo */
+    padding: 0 15px;
+    min-height: 40px;  /* garante que o botão não fique muito pequeno */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#search_button {
+    display: flex;
+    padding-bottom: 20px;
+}
+.result_city {
+    font-size: 50px;
+    min-height: 70px;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+.temp {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+    color: white;
+   background-color: rgb(42, 132, 184);
+   border-radius: 10px;
+}
+
+.resul_temp {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 72px;
+}
+.temp img {
+    width: 72px;
+    height: 72px;
+    object-fit: contain; /*evita distorção*/
+}
+.temperature {
+    font-size: 50px;
+}
+.condition {
+    font-size: 15px;
+    font-weight: 500;
+}
+#more_information {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+
+#maximum {
+    color: rgb(247, 62, 62);
+}
+
+#minimum {
+    color: rgb(66, 93, 245);
+}
+
+#droplet {
+    color: rgb(130, 213, 252);
+}
+
+#colorwind {
+    color: rgb(120, 200, 200);
+}
+
+#rain {
+    color: rgb(70, 130, 220);
+}
+#sun {
+    color: rgb(255, 200, 0);
+}
+#snow {
+    color: rgb(160, 220,255);
+}
+#moon {
+    color: rgb(200, 210, 220);
+}
+#lightning {
+    color: rgb(255, 240, 0);
+}
+#wind {
+    color: rgb(120, 200, 200);
+}

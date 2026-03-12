@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Weath</title>
+</head>
+<body>
+    <div id="container">
+        <div id="search_button">
+        <form id="search">
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="search" name="city_name" id="city_name" placeholder="Buscar Cidade">
+        </form>
+        <button id="btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div class="result_city">
+            <i id="rain" class="fa-solid fa-cloud-showers-heavy"></i>
+            <i id="sun" class="fa-solid fa-sun"></i>
+            <i id="snow" class="fa-solid fa-snowflake"></i>
+            <i id="moon" class="fa-solid fa-moon"></i>
+            <i id="lightning" class="fa-solid fa-bolt-lightning"></i>
+            <i id="wind" class="fa-solid fa-wind"></i>
+
+        </div>
+        <div class="temp">
+            <img id="img_temp" src="https://th.bing.com/th/id/OBWA.v6-106-png-n400?w=72&h=72&c=6&o=6&pid=Weather"
+             alt="Temperature">
+             <div class="resul_temp">
+                <div class="temperature">00.0°C</div>
+             <div class="condition">_____</div>
+             </div>
+            
+        </div>
+        <div id="more_information">
+            <div class="tempmax_name"><i id="maximum" class="fa-solid fa-temperature-high"></i>
+            <p>Temp.max</p>   
+            <div class="tempmax">00.0°C</div></div>
+            <div class="tempmin_name"><i id="minimum" class="fa-solid fa-temperature-low"></i>
+            <p>Temp.min</p>
+            <div class="tempmin">0.0°C</div></div>
+            <div class="humidity_name"><i id="droplet" class="fa-solid fa-droplet"></i>
+            <p>Humidity</p>
+            <div class="humidity">00%</div></div>
+            <div class="wind_name"><i id="colorwind" class="fa-solid fa-wind"></i>
+            <p>Wind</p>
+            <div class="wind">00.0km/h</div>
+        </div>
+        </div>
+    </div>
+    <script type="module" src="script.mjs"></script>
+    
+</body>
+</html>
